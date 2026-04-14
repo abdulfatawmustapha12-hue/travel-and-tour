@@ -1,0 +1,45 @@
+/* about page */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+a{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#head{
+     background-color: rgb(95, 58, 230);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    
+}
+.navbar{
+    width: 100%;
+    min-height: 9vh;
+    display: flex;
+    justify-content: space-evenly;
+       
+}
+.list{
+   display: flex; 
+   align-items: center;
+    justify-content: space-between;
+    gap: 7rem;
+    list-style: none;
+}
+.about{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+
+    
+}
+h1,h2, .para{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
